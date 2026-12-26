@@ -4,7 +4,7 @@
 **PCBMentor | Open Source Hardware Academy**
 
 <p align="center">
-  <img src="Power%20Supply/Images/Mini_3D.png" width="550" alt="3D PCB Render">
+  <img src="Power%20Supply/Images/mini_3D.png" width="550" alt="3D PCB Render">
 </p>
 
 ## Project Overview
@@ -41,7 +41,7 @@ This project is part of the PCBMentor Open Source Hardware Academy, designed to 
 The schematic illustrates the voltage regulation circuit, input and output filtering capacitors, and power connections.
 
 <p align="center">
-  <img src="Power%20Supply/Images/Mini_schematic.png" width="750" alt="Power Supply Schematic">
+  <img src="Power%20Supply/Images/Mini_sch.png" width="750" alt="Power Supply Schematic">
 </p>
 
 ## PCB Layout
